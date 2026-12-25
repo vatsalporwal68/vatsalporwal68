@@ -1,27 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 161" width="440" height="161">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 185" width="440" height="185">
   <style>
     .bg { fill: #0d1117; rx: 8px; }
     .title { font-family: monospace; font-size: 14px; font-weight: bold; fill: #d2a8ff; }
     .lang-lbl { font-family: monospace; font-size: 12px; fill: #c9d1d9; }
     .lang-pct { font-family: monospace; font-size: 11px; fill: #8b949e; }
   </style>
-  <rect class="bg" width="440" height="161" />
+  <rect class="bg" width="440" height="185" />
   <text x="20" y="30" class="title">/// TOP LANGUAGES</text>
   
         <text x="20" y="55" class="lang-lbl">Jupyter Notebook</text>
-        <rect x="140" y="45" width="141" height="10" fill="#f1e05a" rx="3"/>
-        <text x="291" y="55" class="lang-pct">78.9%</text>
+        <rect x="140" y="45" width="130" height="10" fill="#f1e05a" rx="3"/>
+        <text x="280" y="55" class="lang-pct">72.4%</text>
         
         <text x="20" y="79" class="lang-lbl">Python</text>
-        <rect x="140" y="69" width="36" height="10" fill="#3572A5" rx="3"/>
-        <text x="186" y="79" class="lang-pct">20.1%</text>
+        <rect x="140" y="69" width="32" height="10" fill="#3572A5" rx="3"/>
+        <text x="182" y="79" class="lang-pct">17.9%</text>
         
         <text x="20" y="103" class="lang-lbl">HTML</text>
-        <rect x="140" y="93" width="1" height="10" fill="#41b883" rx="3"/>
-        <text x="151" y="103" class="lang-pct">0.9%</text>
+        <rect x="140" y="93" width="7" height="10" fill="#41b883" rx="3"/>
+        <text x="157" y="103" class="lang-pct">4.0%</text>
         
-        <text x="20" y="127" class="lang-lbl">Dockerfile</text>
-        <rect x="140" y="117" width="0" height="10" fill="#e34c26" rx="3"/>
-        <text x="150" y="127" class="lang-pct">0.0%</text>
+        <text x="20" y="127" class="lang-lbl">CSS</text>
+        <rect x="140" y="117" width="5" height="10" fill="#e34c26" rx="3"/>
+        <text x="155" y="127" class="lang-pct">3.0%</text>
+        
+        <text x="20" y="151" class="lang-lbl">JavaScript</text>
+        <rect x="140" y="141" width="4" height="10" fill="#563d7c" rx="3"/>
+        <text x="154" y="151" class="lang-pct">2.8%</text>
         
 </svg>
